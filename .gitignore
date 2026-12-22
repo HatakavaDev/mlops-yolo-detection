@@ -21,3 +21,4 @@ reports/*.png
 
 reports/*.txt
 notebooks/*_result.ipynb
+reports/recv*/
