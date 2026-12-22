@@ -1,0 +1,10 @@
+**
+!configs/
+!configs/inference/
+!configs/inference/requirements.txt
+!configs/api/
+!configs/api/requirements.txt
+!service/
+!service/main.py
+!scripts/
+!scripts/inference_docker.py

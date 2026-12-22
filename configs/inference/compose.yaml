@@ -1,0 +1,13 @@
+services:
+  inference:
+    image: yolo-inference:1.0
+    build:
+      context: ../..
+      dockerfile: configs/inference/Dockerfile
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    environment:
+      HOME: /tmp
+    volumes:
+      - ../../artifacts/lab03/model/best.pt:/app/models/best.pt:ro,z
+      - ../../data/inference/input:/app/input:ro,z
+      - ../../data/inference/output:/app/output:z
