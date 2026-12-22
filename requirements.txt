@@ -1,0 +1,11 @@
+ultralytics
+torch
+torchvision
+jupyter
+notebook
+ipykernel
+matplotlib
+pandas
+numpy
+python-dotenv
+dvc
