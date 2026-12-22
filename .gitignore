@@ -7,10 +7,12 @@ __pycache__/
 *.zip
 runs/
 data/
-datasets/*
+datasets/construction-ppe/
+datasets/construction-ppe-small/
+datasets/coco8/
 !datasets/*.dvc
 !datasets/.gitignore
-models/*
+models/**/*.pt
 !models/*.dvc
 !models/.gitignore
 mlruns/
